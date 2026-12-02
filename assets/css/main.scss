@@ -559,9 +559,9 @@ html[data-theme="dark"] .theme-toggle .theme-toggle-moon {
     margin-right: auto;
     aspect-ratio: 4 / 5;
     object-fit: cover;
-    /* the portrait box crops a landscape photo on the sides; bias right so the
-       face stays off the edge */
-    object-position: 75% center;
+    /* the frame is only slightly taller than this photo, so keep the face
+       near the middle instead of shifting toward one side */
+    object-position: center;
     border: 0;
     padding: 0;
     border-radius: var(--r-lg);
